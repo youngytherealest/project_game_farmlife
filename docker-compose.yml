@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:latest
+    container_name: farmlife_postgres
+    restart: always
+    environment:
+      POSTGRES_USER: farmlife_user
+      POSTGRES_PASSWORD: farmlife_password
+      POSTGRES_DB: farmlife_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - farmlife_pgdata:/var/lib/postgresql/data
+
+volumes:
+  farmlife_pgdata:
