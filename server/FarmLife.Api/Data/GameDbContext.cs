@@ -12,6 +12,7 @@ public class GameDbContext : DbContext
     public DbSet<PlayerProfile> PlayerProfiles => Set<PlayerProfile>();
     public DbSet<ItemDefinition> ItemDefinitions => Set<ItemDefinition>();
     public DbSet<PlayerInventoryItem> PlayerInventoryItems => Set<PlayerInventoryItem>();
+    public DbSet<FarmPlot> FarmPlots => Set<FarmPlot>();
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
@@ -85,6 +86,51 @@ public class GameDbContext : DbContext
                 PlayerProfileId = demoPlayerId,
                 ItemCode = "fire_seed",
                 Quantity = 1
+            }
+        );
+
+        modelBuilder.Entity<FarmPlot>().HasData(
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444441"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 1,
+                State = "Empty"
+            },
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444442"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 2,
+                State = "Empty"
+            },
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444443"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 3,
+                State = "Empty"
+            },
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444444"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 4,
+                State = "Empty"
+            },
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444445"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 5,
+                State = "Empty"
+            },
+            new FarmPlot
+            {
+                Id = Guid.Parse("44444444-4444-4444-4444-444444444446"),
+                PlayerProfileId = demoPlayerId,
+                PlotIndex = 6,
+                State = "Empty"
             }
         );
     }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FarmLife.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b5fb83d6c24c978d0aaa7b069f804cfd755097c6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+acfa70ce01c9923b35ca3ab616c1876511a90877")]
 [assembly: System.Reflection.AssemblyProductAttribute("FarmLife.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FarmLife.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

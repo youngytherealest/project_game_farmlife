@@ -6,6 +6,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddControllers();
 builder.Services.AddScoped<IPlayerService, PlayerService>();
+builder.Services.AddScoped<IFarmService, FarmService>();
 
 builder.Services.AddDbContext<GameDbContext>(options =>
 {

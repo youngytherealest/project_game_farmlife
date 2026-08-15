@@ -22,6 +22,80 @@ namespace FarmLife.Api.Migrations
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
 
+            modelBuilder.Entity("FarmLife.Api.Models.FarmPlot", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<string>("CropItemCode")
+                        .HasColumnType("text");
+
+                    b.Property<DateTime?>("PlantedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<int>("PlotIndex")
+                        .HasColumnType("integer");
+
+                    b.Property<Guid>("PlayerProfileId")
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime?>("ReadyAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<string>("State")
+                        .IsRequired()
+                        .HasColumnType("text");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("FarmPlots");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444441"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 1,
+                            State = "Empty"
+                        },
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444442"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 2,
+                            State = "Empty"
+                        },
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444443"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 3,
+                            State = "Empty"
+                        },
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444444"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 4,
+                            State = "Empty"
+                        },
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444445"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 5,
+                            State = "Empty"
+                        },
+                        new
+                        {
+                            Id = new Guid("44444444-4444-4444-4444-444444444446"),
+                            PlayerProfileId = new Guid("11111111-1111-1111-1111-111111111111"),
+                            PlotIndex = 6,
+                            State = "Empty"
+                        });
+                });
+
             modelBuilder.Entity("FarmLife.Api.Models.ItemDefinition", b =>
                 {
                     b.Property<Guid>("Id")
